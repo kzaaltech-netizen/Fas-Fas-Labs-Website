@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 
 const stats = [
   { value: String(site.teamSize), label: "people on the team" },
-  { value: "3", label: "live products" },
+  { value: "4", label: "live products" },
   { value: "3,059", label: "practice questions in PlacementQuest" },
   { value: "96", label: "levels in ArrowTheGame" },
 ];

@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "About",
-  description: `FAS FAS Labs is a ${site.teamSize}-person product studio in ${site.city}, ${site.country}, building Jyotishly, PlacementQuest and ArrowTheGame.`,
+  description: `FAS FAS Labs is a ${site.teamSize}-person product studio in ${site.city}, ${site.country}, building Jyotishly, PlacementQuest, ArrowTheGame and Saltwind Bakery.`,
   path: "/about",
 });
 
@@ -33,8 +33,8 @@ export default function AboutPage() {
               FAS FAS Labs was registered in {site.city} in June {site.founded}.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-              Today we run three products: Jyotishly for Vedic astrology, PlacementQuest for placement test practice, and ArrowTheGame, a puzzle
-              game with live 1v1 matches.
+              Today we run four products: Jyotishly for Vedic astrology, PlacementQuest for placement test practice, ArrowTheGame, a puzzle
+              game with live 1v1 matches, and Saltwind Bakery, a cozy café game on Google Play.
             </p>
           </Reveal>
         </div>

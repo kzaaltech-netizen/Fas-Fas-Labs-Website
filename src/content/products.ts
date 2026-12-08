@@ -1,9 +1,14 @@
-export type ProductSlug = "jyotishly" | "placementquest" | "arrowthegame";
+export type ProductSlug = "jyotishly" | "placementquest" | "arrowthegame" | "saltwind-bakery";
 
 export type Product = {
   slug: ProductSlug;
   name: string;
   url: string;
+  /** Label for the main button. Defaults to "Visit {name}". */
+  ctaLabel?: string;
+  /** Google Play listing, shown as a second button when the main link is not the store. */
+  playStoreUrl?: string;
+  isGame?: boolean;
   category: string;
   oneLiner: string;
   bullets: string[];
@@ -97,6 +102,8 @@ export const products: Product[] = [
     slug: "arrowthegame",
     name: "ArrowTheGame",
     url: "https://www.arrowthegame.com/",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.app.arrow_verse",
+    isGame: true,
     icon: "/products/arrowthegame/icon.png",
     category: "Games",
     oneLiner:
@@ -130,6 +137,43 @@ export const products: Product[] = [
       accentText: "#B55A1F",
       panelLight: "#F3ECE2",
       panelDark: "#1E1B18",
+    },
+  },
+  {
+    slug: "saltwind-bakery",
+    name: "Saltwind Bakery",
+    url: "https://play.google.com/store/apps/details?id=com.kazaltech.saltwindbakery",
+    ctaLabel: "Get it on Google Play",
+    isGame: true,
+    icon: "/products/saltwind-bakery/icon.png",
+    category: "Games",
+    oneLiner:
+      "A cozy café game where you bake bread, serve villagers and grow a little bakery in a harbour town.",
+    bullets: [
+      "Bake bread, stock the counter and serve the queue",
+      "Build a tea garden, a berry patch and a pie oven",
+      "One hand, short sessions, works offline",
+    ],
+    features: [
+      { title: "Bake and serve", text: "Walk your baker with one finger. Pick wheat, bake bread, serve villagers and collect their coins." },
+      { title: "Grow your café", text: "Add a tea garden, a berry patch, a pie oven and more tables so more villagers stop by." },
+      { title: "Hire Pip", text: "A helper who carries goods for you while you take a break." },
+      { title: "Upgrades", text: "A bigger tray, faster shoes, better recipes and hotter ovens." },
+      { title: "Daily rewards", text: "Missions, daily rewards and a free Lucky Spin every few hours." },
+      { title: "Play anywhere", text: "One hand, portrait, and it works offline." },
+    ],
+    platforms: ["Android"],
+    stats: [],
+    frame: "phone",
+    screenshot: { src: "/products/saltwind-bakery/cafe.png", width: 1080, height: 1920 },
+    gallery: [
+      { src: "/products/saltwind-bakery/cafe.png", width: 1080, height: 1920, frame: "phone", alt: "Saltwind Bakery café with the baker carrying fresh bread" },
+    ],
+    theme: {
+      accent: "#E8822E",
+      accentText: "#B35E17",
+      panelLight: "#F6EDE1",
+      panelDark: "#221A14",
     },
   },
 ];

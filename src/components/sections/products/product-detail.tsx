@@ -33,10 +33,15 @@ export function ProductDetail({ product }: { product: Product }) {
                 </span>
               ))}
             </div>
-            <div className="mt-8">
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <ButtonLink href={product.url} external variant="product">
-                Visit {product.name}
+                {product.ctaLabel ?? `Visit ${product.name}`}
               </ButtonLink>
+              {product.playStoreUrl && (
+                <ButtonLink href={product.playStoreUrl} external variant="ghost">
+                  Get it on Google Play
+                </ButtonLink>
+              )}
             </div>
           </Reveal>
 

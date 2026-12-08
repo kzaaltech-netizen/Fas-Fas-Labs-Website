@@ -31,7 +31,7 @@ export default async function OpengraphImage() {
           <div>Fast to ship.</div>
           <div style={{ color: "#E2A574" }}>Built to stay.</div>
         </div>
-        <div style={{ fontSize: 28, color: "#a39a8f" }}>Jyotishly · PlacementQuest · ArrowTheGame — Ahmedabad, India</div>
+        <div style={{ fontSize: 28, color: "#a39a8f" }}>Jyotishly · PlacementQuest · ArrowTheGame · Saltwind Bakery — Ahmedabad, India</div>
       </div>
     ),
     size,

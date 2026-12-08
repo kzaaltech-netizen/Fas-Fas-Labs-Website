@@ -20,7 +20,7 @@ export default function TermsPage() {
       <h2>Content</h2>
       <p>The text, images and marks on this site belong to {site.name}. Please do not copy them without permission.</p>
       <h2>Our products</h2>
-      <p>Jyotishly, PlacementQuest and ArrowTheGame each have their own terms, published on their own sites.</p>
+      <p>Jyotishly, PlacementQuest, ArrowTheGame and Saltwind Bakery each have their own terms, published on their own sites or store listings.</p>
       <h2>Contact</h2>
       <p>
         <a href={`mailto:${site.email}`}>{site.email}</a>

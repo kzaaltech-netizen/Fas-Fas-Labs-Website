@@ -11,20 +11,20 @@ import { orgId, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Products",
   description:
-    "Jyotishly (Vedic astrology), PlacementQuest (placement test practice) and ArrowTheGame (puzzle game): three live products built by FAS FAS Labs.",
+    "Jyotishly (Vedic astrology), PlacementQuest (placement test practice), ArrowTheGame (puzzle game) and Saltwind Bakery (cozy café game): four live products built by FAS FAS Labs.",
   path: "/products",
 });
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": products.map((p) => ({
-    "@type": p.slug === "arrowthegame" ? ["VideoGame", "SoftwareApplication"] : "SoftwareApplication",
+    "@type": p.isGame ? ["VideoGame", "SoftwareApplication"] : "SoftwareApplication",
     "@id": `${site.url}/products#${p.slug}`,
     name: p.name,
     url: p.url,
     description: p.oneLiner,
     image: `${site.url}${p.screenshot?.src ?? p.icon}`,
-    applicationCategory: p.slug === "arrowthegame" ? "GameApplication" : p.slug === "placementquest" ? "EducationalApplication" : "LifestyleApplication",
+    applicationCategory: p.isGame ? "GameApplication" : p.slug === "placementquest" ? "EducationalApplication" : "LifestyleApplication",
     operatingSystem: p.platforms.join(", "),
     featureList: p.bullets,
     publisher: { "@id": orgId },
@@ -37,7 +37,7 @@ export default function ProductsPage() {
       <JsonLd data={jsonLd} />
       <PageHeader
         title="Our products"
-        intro="An astrology app, a placement test practice site and a puzzle game. All three are designed, built and run by our team."
+        intro="An astrology app, a placement test practice site and two mobile games. All four are designed, built and run by our team."
       />
       <ProductSubnav />
       <div className="container-page">

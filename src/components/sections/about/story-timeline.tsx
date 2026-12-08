@@ -4,8 +4,8 @@ const events = [
   { when: "June 2026", title: "FAS FAS Labs is registered", text: "Registered as a proprietorship in Ahmedabad, Gujarat." },
   {
     when: "Today",
-    title: "Three live products",
-    text: "Jyotishly, PlacementQuest and ArrowTheGame are live, run by a team of seven.",
+    title: "Four live products",
+    text: "Jyotishly, PlacementQuest, ArrowTheGame and Saltwind Bakery are live, run by a team of seven.",
   },
 ];
 

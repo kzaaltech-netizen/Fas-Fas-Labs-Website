@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
 
 const perks = [
   { title: "Work on live products", text: "What you build goes out to real users, usually within your first few weeks." },
-  { title: "Three different products", text: "Astrology, test preparation and games, so there is always something new to learn." },
+  { title: "Four different products", text: "Astrology, test preparation and games, so there is always something new to learn." },
   { title: "Small team", text: "Seven people. You will know everyone and work directly with them." },
 ];
 

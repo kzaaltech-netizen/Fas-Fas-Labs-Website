@@ -4,11 +4,11 @@ import { site } from "@/content/site";
 export const faq: { q: string; a: string }[] = [
   {
     q: `What is ${site.name}?`,
-    a: `${site.name} is an independent product studio in ${site.city}, ${site.country}. A team of ${site.teamSize} designs, builds and runs its own consumer products: Jyotishly, PlacementQuest and ArrowTheGame.`,
+    a: `${site.name} is an independent product studio in ${site.city}, ${site.country}. A team of ${site.teamSize} designs, builds and runs its own consumer products: Jyotishly, PlacementQuest, ArrowTheGame and Saltwind Bakery.`,
   },
   {
     q: `What products does ${site.name} make?`,
-    a: "Jyotishly is a Vedic astrology app with kundli, daily horoscope and panchang. PlacementQuest is placement test practice for six companies, including TCS NQT, Infosys and Wipro NLTH, with 3,059 questions and worked answers. ArrowTheGame is a puzzle game with 96 levels, a daily puzzle and live 1v1 matches, on the web and as a mobile app.",
+    a: "Jyotishly is a Vedic astrology app with kundli, daily horoscope and panchang. PlacementQuest is placement test practice for six companies, including TCS NQT, Infosys and Wipro NLTH, with 3,059 questions and worked answers. ArrowTheGame is a puzzle game with 96 levels, a daily puzzle and live 1v1 matches, on the web and on Google Play. Saltwind Bakery is a cozy café game on Google Play where you bake bread, serve villagers and grow a harbour bakery.",
   },
   {
     q: `Where is ${site.name} based?`,

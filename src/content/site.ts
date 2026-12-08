@@ -4,7 +4,7 @@ export const site = {
   url: "https://www.fasfaslabs.com",
   tagline: "Fast to ship. Built to stay.",
   description:
-    "FAS FAS Labs is a product studio in Ahmedabad, India, building Jyotishly (Vedic astrology), PlacementQuest (placement test practice) and ArrowTheGame (puzzle game).",
+    "FAS FAS Labs is a product studio in Ahmedabad, India, building Jyotishly (Vedic astrology), PlacementQuest (placement test practice), ArrowTheGame (puzzle game) and Saltwind Bakery (cozy café game).",
   email: "kzaaltech@gmail.com",
   city: "Ahmedabad",
   country: "India",

@@ -31,7 +31,7 @@ export function Hero() {
             </h1>
             <Reveal delay={0.6}>
               <p className="mt-8 max-w-[46ch] text-lg leading-relaxed text-muted-foreground md:text-xl">
-                We make our own apps: an astrology app, a placement test practice site and a puzzle game. All three are live and used every day.
+                We make our own apps: an astrology app, a placement test practice site and two mobile games. All four are live and used every day.
               </p>
             </Reveal>
             <Reveal delay={0.75} className="mt-10 flex flex-wrap items-center gap-3">

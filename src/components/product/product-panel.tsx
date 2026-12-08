@@ -48,8 +48,13 @@ export function ProductPanel({ product, className }: { product: Product; classNa
         </ul>
         <div className="mt-10 flex flex-wrap items-center gap-4 lg:mt-auto lg:pt-10">
           <ButtonLink href={product.url} external variant="product">
-            Visit {product.name}
+            {product.ctaLabel ?? `Visit ${product.name}`}
           </ButtonLink>
+          {product.playStoreUrl && (
+            <ButtonLink href={product.playStoreUrl} external variant="ghost">
+              Get it on Google Play
+            </ButtonLink>
+          )}
           <Link
             href={`/products#${product.slug}`}
             className="inline-block py-2 text-sm text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
